@@ -3,7 +3,7 @@ Welcome to the Shuttr wiki!
 
 Shuttr Fullstack Project
 
-* MVP List
+* [MVP List](https://github.com/mattjang96/Shuttr/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend Routes
