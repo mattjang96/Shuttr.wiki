@@ -1,4 +1,4 @@
-# Users
+# `Users`
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 | `id`             | integer   | not null, primary key     |
@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# Photos
+# `Photos`
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -29,7 +29,7 @@
 * index on title
 * index on owner_id
 
-# Albums
+# `Albums`
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -42,7 +42,7 @@
 * user_id references user* s
 * index on owner_id
 
-# Comments
+# `Comments`
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -56,7 +56,7 @@
 * photo_id references photos
 * index on user_id and photo_id
 
-# Tags
+# `Tags`
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
