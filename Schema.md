@@ -25,6 +25,48 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* user_id references users
+* owner_id references users
+* index on title
 * index on owner_id
+
+# Albums
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null, indexed              |
+| description | string    |                                |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* user_id references user* s
+* index on owner_id
+
+# Comments
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| photo_id    | string    | not null, indexed, foreign key |
+| body        | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* user_id references users
+* photo_id references photos
+* index on user_id and photo_id
+
+# Tags
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| tag_name    | integer   | not null                       |
+| photo_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* photo_id references photos
+* index on photo_id
+
+
 
