@@ -40,7 +40,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* this joins table joins tables Photos and Albums
+* this is a joins table that joins Photos and Albums
 * album_id references albums
 * photo_id references photos
 * index on album_id and photo_id
