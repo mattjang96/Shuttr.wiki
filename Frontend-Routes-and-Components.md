@@ -14,7 +14,6 @@ The following routes will be defined in `App` and rendered between `NavBar` and 
      * `SessionForm`
 * `/users/:userId`
      * `UserShow`
-
 * `/photos`
      * `PhotoIndex`
 * `/photos/new`
@@ -23,7 +22,6 @@ The following routes will be defined in `App` and rendered between `NavBar` and 
      *  `PhotoShow`
 * `/photos/:photoId/edit`
      *  `PhotoForm`
-
 * `/albums`
      * `AlbumIndex`
 * `/albums/new`
