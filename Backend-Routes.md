@@ -11,3 +11,10 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
+
+### `photo`
+* `POST /api/photos` - create a new photo
+* `GET /api/photos` - returns all photos
+* `GET /api/photos/:id` - returns a photo
+* `PATCH /api/photos/:id` - edits a photo
+* `DELETE /api/photos/:id` - deletes a photo
