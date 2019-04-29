@@ -31,6 +31,20 @@
 * index on title
 * index on owner_id
 
+# `PhotoAlbums`
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| album_id    | integer   | not null, indexed, foreign key |
+| photo_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* this joins table joins tables Photos and Albums
+* album_id references albums
+* photo_id references photos
+* index on album_id and photo_id
+
 # `Albums`
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
@@ -49,7 +63,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
-| photo_id    | string    | not null, indexed, foreign key |
+| photo_id    | integer   | not null, indexed, foreign key |
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
