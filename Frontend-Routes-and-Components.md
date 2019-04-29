@@ -13,7 +13,8 @@ The following routes will be defined in `App` and rendered between `NavBar` and 
 * `/signup`
      * `SessionForm`
 * `/users/:userId`
-     * `UserShow`&nbsp;
+     * `ProfileComponent`
+     * `UserShow`
 * `/photos`
      * `PhotoIndex`
 * `/photos/new`
@@ -21,7 +22,7 @@ The following routes will be defined in `App` and rendered between `NavBar` and 
 * `/photos/:photoId`
      *  `PhotoShow`
 * `/photos/:photoId/edit`
-     *  `PhotoForm`&nbsp;
+     *  `PhotoForm`
 * `/albums`
      * `AlbumIndex`
 * `/albums/new`
