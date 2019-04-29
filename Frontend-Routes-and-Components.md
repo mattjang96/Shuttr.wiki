@@ -6,7 +6,7 @@
 
 The following routes will be defined in `App` and rendered between `NavBar` and `Footer`
 
-* /
+*`/`
      * `Splash`
 * `/login`
      * `SessionForm`
