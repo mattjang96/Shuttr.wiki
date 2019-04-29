@@ -12,4 +12,11 @@ The following routes will be defined in `App` and rendered between `NavBar` and 
      * `SessionForm`
 * `/signup`
      * `SessionForm`
-* 
+* `/users/:userId`
+     * `UserShow`
+* `/photos`
+     * `PhotoIndex`
+* `/photos/new`
+     * `PhotoForm`
+* `/photos/:photoId`
+     *  `PhotoShow`
