@@ -24,15 +24,13 @@
         id: 5,
         title: "rose",
         ownerId: 1,
-        description: "macro photography of a rose",
-        photoUrl: "mattyj.jpg" 
+        description: "macro photography of a rose"
       },
       11: {
         id: 11,
         title: "german shepherd",
         ownerId: 2,
-        description: "German shepherd in the park",
-        photoUrl: "germanshepherd.jpg"
+        description: "German shepherd in the park"
       }
     }
     albums: {
