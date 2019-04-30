@@ -49,7 +49,7 @@
         description: "Memories from Korean trip",
       }
     }
-    photo-albums: {
+    photoAlbums: {
       1: {
         id: 1,
         photoId: 5,
