@@ -1,7 +1,7 @@
 # MVP List
 Shuttr, a Flickr clone, is a social media application that allows users to publicly share uploaded photos that other users can view and comment on.
 
-## 1. Hosting on Heroku (5/10, 1 day)
+## 1. Hosting on Heroku (5/01, 1 day)
 
 ## 2. Sign Up, Sign In, and Guest Sign In (4/30, 2 Days)
 * Users can sign up, sign in, sign out
