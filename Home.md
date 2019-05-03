@@ -1,7 +1,8 @@
 Welcome to the Shuttr wiki!
 # Shuttr Design Documents
 
-Shuttr Fullstack Project (_work in progress_)
+Shuttr Fullstack Project 
+[Shuttr Live Link](https://shuttr.herokuapp.com/#/)
 
 * [MVP List](https://github.com/mattjang96/Shuttr/wiki/MVP-List)
 * [Schema](https://github.com/mattjang96/Shuttr/wiki/Schema)
